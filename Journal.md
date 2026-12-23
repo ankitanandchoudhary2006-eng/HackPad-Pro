@@ -40,6 +40,15 @@ after that I added the underneath LEDs to each of the switch making sure that th
 So Now I started laying down all the components of the RP2040 circuit first I placed the USB-C module and added it's required circuit then I added the voltage regulator circuit after that I added all the connecting holes for the screws <br> <img width="1011" height="715" alt="Screenshot 2026-12-23 183829" src="https://github.com/user-attachments/assets/7bc5294a-2f3a-4b56-b5dc-ac469d31bb11" /> after that I arranged the components for all the main circuit like the ossilator , flash memory and stated placing it onto the PCB . I made sure that there is enough of room for routing and differencial pair rout and routes end up being clean <br> <img width="622" height="752" alt="Screenshot 2026-12-23 184947" src="https://github.com/user-attachments/assets/9b1c8f58-bf3a-4700-a094-fed0a9d6b06d" /><br><img width="556" height="695" alt="Screenshot 2026-12-23 185239" src="https://github.com/user-attachments/assets/a34094e4-eb4f-4e25-a1b7-106a431d28c1" />
 <br>
 
+## December 12  - 0.5  hours
+### Finilizing the connection for each rows ,columns , screen , Led
+
+So I finilized all the connections for each of the row ,column and the Leds and Screen . I made sure that I choose the most simplest and nearset connection Osthat it is easy and clean to rout 
+
+<br> <img width="530" height="671" alt="Screenshot 2026-12-23 203117" src="https://github.com/user-attachments/assets/c090c34f-355f-4301-b870-1086b234d123" />
+<br>
+
+
 
 
 
