@@ -19,17 +19,17 @@ THe CAD of the Hackpad is in 3 Layers TOP,Middle,Bottom. The bottom layer is inc
 
 ## BOM
 
-Item|Price (USD)|Link
- Switches (pack of 10 )|3.1 |https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/kailh-box-jade-switch/
- Key Caps(pack of 5) * 2  |1.05 | https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-keycaps-1u/?attribute_pa_variations=off-white
- Shipping |1.1 | https://meckeys.com
- Diodes (x9)| 0.45 |https://quartzcomponents.com/products/1n4744a-15v-zener-diode
- SK6812MINI-E (x9)| 0.87|,https://www.etstore.in/products/e9974?srsltid=AY6E96384Nyy2g-6tsR9rdVu8MOeB9f6nkheBTfq_X3rZnaFWEhxbNo0
- OLED Screen |1.94|https://quartzcomponents.com/collections/all/products/0-91-inch-128x32-blue-oled-display-module-with-i2c-iic-serial-interface
- PCB + PCBA   | 2 + 41.14 | https://jlcpcb.com
- JLCPCB Shipping | 11.47 | https://jlcpcb.com
- 3D print | 0 (My friend has a printer)|
-  Total , **63.12**, 
+Item|Price (USD)|Link|
+ Switches (pack of 10 )|3.1 |https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/kailh-box-jade-switch/|
+ Key Caps(pack of 5) * 2  |1.05 | https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-keycaps-1u/?attribute_pa_variations=off-white|
+ Shipping |1.1 | https://meckeys.com|
+ Diodes (x9)| 0.45 |https://quartzcomponents.com/products/1n4744a-15v-zener-diode|
+ SK6812MINI-E (x9)| 0.87|,https://www.etstore.in/products/e9974?srsltid=AY6E96384Nyy2g-6tsR9rdVu8MOeB9f6nkheBTfq_X3rZnaFWEhxbNo0|
+ OLED Screen |1.94|https://quartzcomponents.com/collections/all/products/0-91-inch-128x32-blue-oled-display-module-with-i2c-iic-serial-interface|
+ PCB + PCBA   | 2 + 41.14 | https://jlcpcb.com|
+ JLCPCB Shipping | 11.47 | https://jlcpcb.com|
+ 3D print | 0 (My friend has a printer)||
+  Total | **63.12**||
 
 
 
