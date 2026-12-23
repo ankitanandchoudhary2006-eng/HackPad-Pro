@@ -32,7 +32,7 @@ THe CAD of the Hackpad is in 3 Layers TOP,Middle,Bottom. The bottom layer is inc
  |3D print | 0 (My friend has a printer)||
  | Total | **63.12**||
 
-
+**Proper BOM of per Components used in PCBA is in BOM.csv**
 
  ## Schematics
 <img width="1020" height="591" alt="Screenshot 2026-12-24 000135" src="https://github.com/user-attachments/assets/4c3a2f93-87e6-48b0-9d8e-6e706e7c6a6e" />
