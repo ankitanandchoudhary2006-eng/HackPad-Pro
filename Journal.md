@@ -48,7 +48,20 @@ So I finilized all the connections for each of the row ,column and the Leds and 
 <br> <img width="530" height="671" alt="Screenshot 2026-12-23 203117" src="https://github.com/user-attachments/assets/c090c34f-355f-4301-b870-1086b234d123" />
 <br>
 
+## December 13  -  1.5  hours
+### Routing the Diodes,Rows,Columns and the LEDs
 
+So first I routed all the diodes to the Switch then I routed all the Rows and columns . I routed the horizontal lines on top layer and vertical connections on the bottom layer then I routed the LEDs Data lines on the bottom layer and I had to use few via as there were no way to rout . 
+<br> <img width="815" height="631" alt="Screenshot 2026-12-23 205307" src="https://github.com/user-attachments/assets/102650a3-8468-4441-b222-e3964f80a129" />
+<br>
+
+## December 13  -  2.5  hours
+### finished all the routing (RP2040 circuit and Micropad connections) 
+
+So First I started with rotuing all Rp2040 chip connections like the USB-C , Voltage regulator , ossilator and the flash circuit . I made sure that the routs are clean ans simple  <br> <img width="1083" height="726" alt="Screenshot 2026-12-23 221058" src="https://github.com/user-attachments/assets/6b24b4f7-0f17-43f9-b7c4-fc5b83581384" />
+<br> then I routed all the switch/LED and display connections onto the RP2040
+<br> <img width="423" height="573" alt="image" src="https://github.com/user-attachments/assets/f1d83374-e8ea-4cf6-9bb3-3cf9e8796051" />
+<br>
 
 
 
