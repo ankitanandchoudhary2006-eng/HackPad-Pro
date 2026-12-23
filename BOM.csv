@@ -9,30 +9,28 @@ Item,Price (USD),Link
  JLCPCB Shipping , 11.47 , https://jlcpcb.com
  3D print , 0 (My friend has a printer), 
  Total , 63.12, 
- 
-Comment,Quantity,Price (USD),Link
-1uF,2,0.008,https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923
-10uF,4,0.0504,https://jlcpcb.com/partdetail/20411-CL10A106KP8NNNC/C19702
-33pF,4,0.0064,https://jlcpcb.com/partdetail/1914-0402CG330J500NT/C1562
-0.1uF,8,0.0184,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525
-USB_C_Receptacle_USB2.0_14P,2,0.6744,https://jlcpcb.com/partdetail/CHINBAN-USBC1_AF043/C50305657
-5.1K,4,0.0032,https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905
-27,20,0.024,https://jlcpcb.com/partdetail/25843-0402WGF270JTCE/C25100
-1K,4,0.004,https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
-10K,2,0.0018,https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744
-SW_Push,2,1.0418,https://jlcpcb.com/partdetail/55982-DSIC01LHGET/C54957
-MCP1700x-330xxTT,2,3.3238,https://jlcpcb.com/partdetail/MicrochipTech-MCP1703_5002EDB/C145389
-RP2040,2,2.1618,https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
-W25Q16JVUXIQTR,2,2.9332,https://jlcpcb.com/partdetail/WinbondElec-W25Q16JVUXIQ/C2843335
-12MHz,6,0.3744,https://jlcpcb.com/partdetail/C55155400
-Economic PCBA Price (Total),,41.14,
-Setup Fee,,8.24,
-Stencil,,1.55,
-Panel,,0.0,
-Large Size,,0.0,
-Components (14 items),,10.63,
-Extended components fee,,15.45,
-SMT Assembly,,0.44,
-Hand-soldering labor fee,,3.61,
-Manual Assembly,,0.36,
-Nitrogen reflow soldering,,0.86,
+ PCBA BREAKDOWN, PCBA BREAKDOWN, PCBA BREAKDOWN
+Comment,Price (USD),Link
+1uF x2,0.008,https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923
+10uF x4,0.0504,https://jlcpcb.com/partdetail/20411-CL10A106KP8NNNC/C19702
+33pF x4,0.0064,https://jlcpcb.com/partdetail/1914-0402CG330J500NT/C1562
+0.1uF  x8,0.0184,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525
+USB_C_Receptacle_USB2.0_14P x2,0.6744,https://jlcpcb.com/partdetail/CHINBAN-USBC1_AF043/C50305657
+5.1K x4,0.0032,https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905
+27uf x20,0.024,https://jlcpcb.com/partdetail/25843-0402WGF270JTCE/C25100
+1K x4,0.004,https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+10K x2,0.0018,https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744
+SW_Push x2,1.0418,https://jlcpcb.com/partdetail/55982-DSIC01LHGET/C54957
+MCP1700x-330xxTT x2,3.3238,https://jlcpcb.com/partdetail/MicrochipTech-MCP1703_5002EDB/C145389
+RP2040 x2,2.1618,https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
+W25Q16JVUXIQTR x2,2.9332,https://jlcpcb.com/partdetail/WinbondElec-W25Q16JVUXIQ/C2843335
+12MHz x6,0.3744,https://jlcpcb.com/partdetail/C55155400
+Economic PCBA Price (Total),41.14,
+Setup Fee,8.24,
+Stencil,1.55,
+Components (14 items),10.63,
+Extended components fee,15.45,
+SMT Assembly,0.44,
+Hand-soldering labor fee,3.61,
+Manual Assembly,0.36,
+Nitrogen reflow soldering,0.86,
