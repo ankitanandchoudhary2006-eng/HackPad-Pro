@@ -20,6 +20,7 @@ THe CAD of the Hackpad is in 3 Layers TOP,Middle,Bottom. The bottom layer is inc
 ## BOM
 
 |Item|Price (USD)|Link|
+|-|-|-|
  |Switches (pack of 10 )|3.1 |https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/kailh-box-jade-switch/|
 | Key Caps(pack of 5) * 2  |1.05 | https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-keycaps-1u/?attribute_pa_variations=off-white|
 | Shipping |1.1 | https://meckeys.com|
