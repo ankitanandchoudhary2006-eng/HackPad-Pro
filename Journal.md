@@ -63,9 +63,24 @@ So First I started with rotuing all Rp2040 chip connections like the USB-C , Vol
 <br> <img width="423" height="573" alt="image" src="https://github.com/user-attachments/assets/f1d83374-e8ea-4cf6-9bb3-3cf9e8796051" />
 <br>
 
-
-
+## December 14  -  2.25  hours
+### Added FillZones and Solved all the errors 
+So I Stared with maing the top layer fillzone as GND and I divided bottom layer into 2 fillzone 3.3V on the upper half as it included most of the RP2040 circuit and needed more of it and the bottom part as 5V GND as there were LEDS onto this part <br> <img width="732" height="660" alt="Screenshot 2026-12-23 222437" src="https://github.com/user-attachments/assets/e547d92c-c34d-4bf1-bcf1-9a993860b7ae" />
 <br>
+then I started solving errors from the bottom part there were multiple GNd and Power misconnection  <br> <img width="527" height="325" alt="Screenshot 2026-12-23 222517" src="https://github.com/user-attachments/assets/761aad70-167f-4f45-a275-98999ce84970" />
+<br> <img width="621" height="307" alt="Screenshot 2026-12-23 223027" src="https://github.com/user-attachments/assets/bcb0f00d-964c-4e79-897c-d6a36dc13f7e" />
+<br> So one by one I started solvong it . While maintain a proper Clean Fillzone and rout . This is the final look <br> <img width="817" height="601" alt="Screenshot 2026-12-23 223213" src="https://github.com/user-attachments/assets/ec36d84c-30c6-44ef-b5cd-e4cf404df2c3" />
+<br>
+
+Same with the Top layer there were many GNd and 3.3V disconnections and also there were few Rp2040 internal disconecctions <br> <img width="1062" height="386" alt="Screenshot 2026-12-23 223232" src="https://github.com/user-attachments/assets/0b731a54-6fc9-4a5e-96b2-6372d7d83da0" />
+<br>
+
+So I solved them then I DRC the board and solved all of that and this is the Fianl look of the PCB <br><img width="997" height="687" alt="Screenshot 2026-12-23 223623" src="https://github.com/user-attachments/assets/233ce21d-ff5d-45eb-96f4-8c89a9e8b4db" />
+<br>
+<img width="720" height="641" alt="image" src="https://github.com/user-attachments/assets/81c2f441-ffa3-4c92-b1ae-01d5b7fb5968" />
+<br>
+
+
 <br>
 
 <br><br>
