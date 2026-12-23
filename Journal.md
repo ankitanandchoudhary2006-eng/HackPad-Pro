@@ -80,8 +80,33 @@ So I solved them then I DRC the board and solved all of that and this is the Fia
 <img width="720" height="641" alt="image" src="https://github.com/user-attachments/assets/81c2f441-ffa3-4c92-b1ae-01d5b7fb5968" />
 <br>
 
+## December 15  - 4.5  hours
+### Making the CAD 
 
+So I started with making the CAD for the HackPAD . I made sure that the CAD was as compact as possible . I took the insperation from the reference itself . So I first started up with designing the Sketch for the main body of the HACKPAD . I impoted the CAD of the PCB first onto fusion then I made a sketch for it and added Boundry and holes for screws and few outlines for Extra Base <br><img width="535" height="552" alt="Screenshot 2026-12-23 231310" src="https://github.com/user-attachments/assets/bdf5ede0-4468-4b5d-8d1b-76f509948243" />
+<br> <img width="558" height="596" alt="Screenshot 2026-12-23 231322" src="https://github.com/user-attachments/assets/98a31d7f-daa2-486a-a8ca-3d7d7becdff8" />
 <br>
+then I sketched the basic version of the Base CAD <br> <img width="667" height="586" alt="Screenshot 2026-12-23 231825" src="https://github.com/user-attachments/assets/1a319dbc-14b4-4b41-a6e7-61a3476fd358" />
+<br><img width="636" height="567" alt="Screenshot 2026-12-23 231845" src="https://github.com/user-attachments/assets/9fb8c944-6717-4eb1-b55e-e24e174c2ec2" />
+<br>
+After that I made the Sketch for the Middle Layer . I skechched all the things that would pass through it like the Switch and the Oled display <br><img width="716" height="567" alt="Screenshot 2026-12-23 232236" src="https://github.com/user-attachments/assets/c2bc0dc1-4910-47ce-a906-264d6b5c68ae" />
+<br><img width="798" height="612" alt="Screenshot 2026-12-23 232303" src="https://github.com/user-attachments/assets/a1534471-7d11-4211-833d-6aab6f6c15f8" />
+<br>
+
+after that I sjetxhed the Top Layer CAD and added it to the CAD
+<br> <img width="460" height="522" alt="Screenshot 2026-12-23 232736" src="https://github.com/user-attachments/assets/f0a4b885-d722-4eda-97dd-28d0e66ce6d5" />
+<br><img width="582" height="567" alt="Screenshot 2026-12-23 232939" src="https://github.com/user-attachments/assets/a432187a-c2f6-4713-a774-29d2725c68d0" />
+<br>
+then I had to make some cuts for the display and the USB-C <br><img width="460" height="355" alt="Screenshot 2026-12-23 233048" src="https://github.com/user-attachments/assets/61a00ca2-9025-446b-8c15-c14349b8af30" />
+
+<br> <img width="440" height="497" alt="Screenshot 2026-12-23 233236" src="https://github.com/user-attachments/assets/cfb3b148-c06b-433b-9672-729ffb5d651a" />
+<br>
+
+at the END I started polishing the CAD and this is how the END result Came out to be <br> <img width="785" height="562" alt="Screenshot 2026-12-23 233957" src="https://github.com/user-attachments/assets/c08b7346-8456-4630-9997-34a626db34ff" />
+<br><img width="680" height="425" alt="Screenshot 2026-12-23 234012" src="https://github.com/user-attachments/assets/c00e9616-5d81-4305-863a-33fc120db4ed" />
+
+<br><img width="700" height="445" alt="Screenshot 2026-12-23 234028" src="https://github.com/user-attachments/assets/3f1e2d79-ec9d-4817-8c1f-7b9ee15fe32d" />
+
 
 <br><br>
 
