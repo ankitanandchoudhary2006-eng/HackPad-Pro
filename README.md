@@ -21,5 +21,16 @@ To make the PCB even more compact I have decided to use the RP2040 chip insted o
 <br> <img width="1003" height="570" alt="image" src="https://github.com/user-attachments/assets/fdbb72c9-0a45-43a6-886f-1f41c3f15bc3" />
 <br>
 
+## December 11-12  - 2.0  hours
+### Making the PCB layout  - 1  (laying out all the switches ,dioded, display and the leds )
+
+So I started with the PCB layout <br><img width="490" height="532" alt="Screenshot 2026-12-23 180219" src="https://github.com/user-attachments/assets/c952cf39-b6dc-47af-90d7-0309f37b35ed" />
+<br>
+
+First I placed all the switches in the order then I added all the diodes after that I added the layer Switch and the Oled display . I made sure that the switch are layed down properly <br> <img width="396" height="517" alt="Screenshot 2026-12-23 181238" src="https://github.com/user-attachments/assets/00da2e8f-fef8-4ad5-be37-42e347d36473" />
+<br>
+after that I added the underneath LEDs to each of the switch making sure that there is enough space to rout inbetween of them at the end I changed the diodes to move underneath (on the other side of the PCB ) So it turns out to be a bit more ease to solder it down and I added the boundry as well  <br><img width="552" height="717" alt="Screenshot 2026-12-23 182021" src="https://github.com/user-attachments/assets/6c7b0a71-51f9-4b16-a62c-3da2af89a61a" />
+ <br><img width="630" height="672" alt="Screenshot 2026-12-23 182138" src="https://github.com/user-attachments/assets/b5ed1bf9-dab1-4c4e-a519-eb31efb75c80" />
+<br>
 
 <br><br>
