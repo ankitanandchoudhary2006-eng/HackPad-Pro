@@ -108,10 +108,6 @@ at the END I started polishing the CAD and this is how the END result Came out t
 <br><img width="700" height="445" alt="Screenshot 2026-12-23 234028" src="https://github.com/user-attachments/assets/3f1e2d79-ec9d-4817-8c1f-7b9ee15fe32d" />
 
 
-## December 15  - 2.5  hours
-### Made a simple firmware for the Micropad 
-SO I just made a simple firmware for my Micropad which does the basics for what we built it for . It shows the option of selected layer on the screen and you could change the selected layer by pressing the Top switch , all the 9 switch has a baisc action to perform and the LEDs blinks when the HackPAd is on ya that is it <br> <img width="712" height="811" alt="Screenshot 2026-12-24 001313" src="https://github.com/user-attachments/assets/3088abf5-b1d5-4725-bcf9-f98fa9336093" />
-<br>
 
 ## December 24  - 1.0  hours
 ### Uploaded it on github and made the BOM
@@ -119,7 +115,7 @@ So I uploaded everthing on githib and made the BOM and a proper Readme .
 <br><img width="1220" height="1013" alt="image" src="https://github.com/user-attachments/assets/1be427c6-9825-4dc2-9dcd-e6030cf0edb9" />
 <br>
 
-## TOTAL hours - 27.0 hours
+## TOTAL hours - 24.5 hours
 
 
 
